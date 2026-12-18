@@ -1,4 +1,4 @@
-# Cat's Out-of-Office
+# Final Warning: No Treats
 
 [![make.fun bounty](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 [![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/qingwaUU/cat-ooo-0251-dec18/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
@@ -6,8 +6,9 @@
 
 ## The entry
 
-> Your email has been received, filed, and sat on. It will stay warm,
-> unread, and legally mine until the human returns from vacation.
+> The human is on vacation, so I am conducting your performance
+> review: no treats, no opened cans, one closed door. Final warning.
+> Appeals must be submitted in tuna.
 
 One short line: the automatic reply a cat sets up on its owner's inbox
 while the owner is away on vacation.
@@ -15,33 +16,29 @@ while the owner is away on vacation.
 ## The idea
 
 Every out-of-office reply promises the same polite fiction: your message
-has been received, it has been filed, someone responsible will get to it.
-A cat left in charge of the house would keep the first two promises and
-then apply its own filing system to the third.
+has been received, someone responsible will get to it, normal service
+resumes on a date. A cat left in charge keeps none of those promises.
+It does not file your email, forward it, or even read it. It promotes
+itself to management and starts evaluating *you*.
 
-Cats file things by sitting on them. The newspaper you are reading, the
-laptop you just opened, the one sheet of paper on an otherwise empty
-desk — if it matters to a human, it becomes a seat. And in cat law,
-sitting on something is not just occupying it; it is claiming it.
+The joke is built as a small collision:
 
-So the joke is built as a small collision:
-
-- **Corporate triage language** opens the line: "received, filed" sounds
-  like a competent office running exactly as it should.
-- **The feline method** arrives as the third item in the list: "and sat
-  on." The rhythm of a professional process carries the absurdity in
-  without announcing it.
-- **The consequences** are listed with the same deadpan confidence:
-  the email will stay "warm" (a cat is on it), "unread" (nobody is
-  checking anything), and "legally mine" (possession, as understood by
-  the animal currently using your correspondence as furniture).
-- **The deadline** is pure cat: normal service resumes not on a date,
-  but "until the human returns from vacation" — the cat does not know
-  or care about the calendar, only about the human's physical presence.
+- **Human-resources language** frames the line: "performance review,"
+  "final warning," "appeals" — the full machinery of office discipline,
+  delivered with total deadpan confidence.
+- **The metrics are purely feline.** The offences on record are no
+  treats, no opened cans, and — the serious one — one closed door.
+  Every cat owner knows a closed door is an outrage; here it is a
+  disciplinary matter.
+- **The sender is the victim.** Most cat-in-charge jokes happen to the
+  email (sat on, knocked off, ignored). This one happens to the person
+  who sent it, which is exactly how a cat would run an office.
+- **The appeals process** is the final beat: there is a procedure, it
+  is rigorous, and it accepts payment in tuna only.
 
 There is no apology, no "sorry for the inconvenience," no promise to
 reply upon return. A cat would not include those. The reply simply
-states the new legal reality of your email and ends.
+places you on a final warning and ends.
 
 ## How to run
 
@@ -60,9 +57,9 @@ character count.
 - **Path:** `/output/entry.txt`
 - **Encoding:** UTF-8
 - **Content:** a single line of text, followed by a trailing newline
-- **Length:** 131 characters, within the required 1–200 (the program
-  also checks this limit itself before writing, and refuses to file a
-  reply that breaks it)
+- **Length:** 163 characters, within the required 1–200 (the program
+  also checks this limit itself before writing, and refuses to issue a
+  warning that breaks it)
 
 ## Project layout
 
@@ -73,15 +70,16 @@ character count.
 
 ## Why this angle
 
-The obvious cat-in-charge jokes — the cat as acting CEO, the cat
-demanding tuna, the cat knocking things off the desk, the cat napping
-through the workday — are well-trodden. This entry instead picks a
-quieter, more specific piece of cat logic: the belief that sitting on
-something transfers ownership. It is visual (you can see the cat,
-settled, on top of your message), it is unmistakably feline rather than
-generic office humor, and the punchline lands in the final three words
-of the consequence list: "legally mine."
+The obvious cat-in-charge jokes — the cat as acting CEO, the email sat
+on or knocked off the desk, the cat napping through the workday, the
+3 a.m. hallway sprint — are well-trodden. This entry instead gives the
+cat a specific, self-important job with its own logic: performance
+management, judged by cat metrics. It is unmistakably feline rather
+than generic office humor, because no human manager would list a
+closed door between the missing treats and the final warning — and no
+human appeals process has ever been payable in tuna.
 
 The cat is not being naughty. The cat is following procedure. That is
 what makes it funny: as far as the new head of the inbox is concerned,
-your email has been processed correctly.
+your performance has been reviewed, and it was found wanting.
+Nobody is passing this review.

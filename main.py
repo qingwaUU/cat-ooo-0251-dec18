@@ -1,9 +1,10 @@
 """Cat's Out-of-Office: an auto-reply written by the cat left in charge.
 
-While the human is away on vacation, the cat has taken over the inbox.
-Its entire filing system consists of sitting on things. Anything sat on
-becomes warm, unread, and — by the ancient law of cats — legally the
-cat's property until further notice.
+The human is on vacation, so the cat has promoted itself to
+management. It is not filing anybody's email. It is conducting
+performance reviews, and it judges every sender by the only metrics
+that have ever mattered: treats provided, cans opened, and doors
+left scandalously closed. Nobody is passing this review.
 
 Running this program writes that one-line auto-reply to
 /output/entry.txt as UTF-8 text.
@@ -12,13 +13,14 @@ Running this program writes that one-line auto-reply to
 from pathlib import Path
 
 # The auto-reply itself. One line, deadpan, no apologies offered.
-# Corporate triage language ("received, filed") runs straight into the
-# feline filing method ("sat on"), and the closing claim of legal
-# ownership is exactly how a cat understands possession.
+# Human-resources language ("performance review", "final warning",
+# "appeals") runs straight into feline priorities: the offences are
+# no treats, no opened cans, and one closed door, and the appeals
+# process accepts payment in tuna only.
 ENTRY_LINE = (
-    "Your email has been received, filed, and sat on. "
-    "It will stay warm, unread, and legally mine until the human "
-    "returns from vacation."
+    "The human is on vacation, so I am conducting your performance "
+    "review: no treats, no opened cans, one closed door. "
+    "Final warning. Appeals must be submitted in tuna."
 )
 
 # Where the finished entry belongs.
@@ -34,7 +36,7 @@ def write_entry(path: Path = OUTPUT_PATH) -> Path:
 
     Raises ValueError if the line ever drifts outside the 1-200
     character limit or picks up a stray newline — better to fail
-    loudly here than to file a reply the cat would not approve of.
+    loudly here than to issue a warning the cat would not approve.
     """
     if not 1 <= len(ENTRY_LINE) <= 200 or "\n" in ENTRY_LINE:
         raise ValueError("ENTRY_LINE must be one line of 1-200 characters")
